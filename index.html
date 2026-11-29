@@ -342,13 +342,21 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
   *,*::before,*::after{transition:none !important;animation:none !important}
 }
 </style>
-</head>
+<!--hreflang--><link rel="alternate" hreflang="he" href="https://partners.magicaiisrael.com/"><link rel="alternate" hreflang="en" href="https://partners.magicaiisrael.com/en/"><link rel="alternate" hreflang="ru" href="https://partners.magicaiisrael.com/ru/"><link rel="alternate" hreflang="x-default" href="https://partners.magicaiisrael.com/"><!--/hreflang--><style id="lang-css">
+.lang{display:flex;align-items:center;gap:2px;font-family:Manrope,Heebo,system-ui,sans-serif;font-size:13px;font-weight:700;direction:ltr}
+.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:9px;color:var(--mute);text-decoration:none;transition:color .2s,background .2s}
+.lang a:hover{color:var(--ink);background:rgba(14,20,36,.05)}
+.lang a[aria-current]{color:var(--ink);background:#e8ecf4}
+.lang a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.lang a[lang=he]{font-family:Heebo,system-ui,sans-serif;font-size:14px}
+@media (max-width:640px){.lang a{min-height:40px;padding:0 9px}}
+</style></head>
 <body>
 
 <header class="hdr">
   <div class="wrap">
     <div class="logo" aria-label="Magic AI"><img class="logo-mark" src="img/magic-logo.png" alt="" width="34" height="34">MAGICAI</div>
-    <div class="hdr-side">
+    <div class="hdr-side"><!--lang--><nav class="lang" aria-label="Language"><a href="./" lang="he" hreflang="he" aria-current="page">עברית</a><a href="en/" lang="en" hreflang="en">EN</a><a href="ru/" lang="ru" hreflang="ru">RU</a></nav><!--/lang-->
       <span class="hdr-tag">תוכנית השותפים למשרדי אדריכלות</span>
       <a class="btn sm ink" href="#apply">אני רוצה לשמוע על השותפות</a>
     </div>
@@ -716,5 +724,6 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 })();
 </script>
 <script src="js/track.js" defer></script>
-</body>
+<script>/* language switcher keeps the per-lead ?t= token */
+document.querySelectorAll('.lang a').forEach(function(a){ a.href = a.getAttribute('href') + location.search; });</script></body>
 </html>
